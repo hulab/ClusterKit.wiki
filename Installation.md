@@ -68,7 +68,7 @@ import ClusterKit.MapKit
 
 # GoogleMaps
 
-As GoogleMaps is still a static framework, ClusterKit for GoogleMaps is not available as a dependancy.
+As GoogleMaps is still a static framework, ClusterKit for GoogleMaps is not available as a dependency.
 if you aim to integrate ClusterKit with GoogleMaps, you will need few more steps:
 
 1. In your project, create a group named `ClusterKit`.
