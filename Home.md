@@ -6,4 +6,5 @@
 
 # Table of Contents
 
-1. [Installation](https://github.com/hulab/ClusterKit/wiki/Installation)
+1. [MapKit](https://github.com/hulab/ClusterKit/wiki/MapKit)
+2. [GoogleMaps](https://github.com/hulab/ClusterKit/wiki/GoogleMaps)
