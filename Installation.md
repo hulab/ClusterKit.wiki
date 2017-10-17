@@ -68,7 +68,13 @@ import ClusterKit.MapKit
 
 # GoogleMaps
 
-As GoogleMaps is still a static framework, ClusterKit for GoogleMaps is not available as a dependency.
+> **Note:** These instructions are only for the case where you have a `Podfile`
+> that declares `use_frameworks!` in it. If your `Podfile` doesn't have `use_frameworks!` in it, please use the `'ClusterKit/GoogleMaps'` subspec directly:
+> ```ruby
+> pod 'ClusterKit/GoogleMaps'
+> ```
+
+As GoogleMaps is still a static framework, ClusterKit for GoogleMaps is not available as a framework dependency.
 if you aim to integrate ClusterKit with GoogleMaps, you will need few more steps:
 
 1. In your project, create a group named `ClusterKit`.
