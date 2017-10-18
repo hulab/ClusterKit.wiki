@@ -8,3 +8,4 @@
 
 1. [MapKit](https://github.com/hulab/ClusterKit/wiki/MapKit)
 2. [GoogleMaps](https://github.com/hulab/ClusterKit/wiki/GoogleMaps)
+3. [Mapbox](https://github.com/hulab/ClusterKit/wiki/MapKit)
